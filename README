@@ -1,0 +1,38 @@
+Projeto desenvolvido com o objetivo de estudar processamento de linguagem natural (NLP) e machine learning aplicado a documentos PDF.
+
+# Classificador e Buscador de Documentos em PDF
+
+Este projeto permite **extrair texto de arquivos PDF**, **classificar o conteúdo** em categorias pré-definidas usando Machine Learning, e realizar **buscas por palavras-chave** ou expressões em linguagem natural.
+
+## Funcionalidades
+
+- **Extração de texto** de documentos PDF usando a biblioteca `PyMuPDF (fitz)`.
+- **Classificação automática** dos documentos em categorias usando `scikit-learn`.
+- **Busca de palavras-chave** com realce nos trechos encontrados.
+- **Interface via terminal** com menu interativo.
+- Fácil expansão para integrar **modelos de linguagem** (como Ollama, LLaMA, GPT4All).
+
+---
+
+## Requisitos
+
+Antes de rodar o projeto, instale os seguintes pacotes Python:
+
+```bash
+pip install fitz
+pip install scikit-learn
+pip install nltk
+pip install pandas
+pip install matplotlib
+
+Como Usar
+
+ Clone este repositório ou copie o código para uma pasta no seu computador.
+ Coloque seus arquivos PDF na pasta dados/
+ Execute o script principal:
+   python seu_arquivo.py
+
+Melhorias Futuras:
+ - Adicionar busca semântica usando sentence-transformers.
+ - Criar resumos automáticos dos documentos.
+ - Integrar com modelos de linguagem locais (Ollama, LLaMA).
