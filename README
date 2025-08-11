@@ -19,6 +19,7 @@ Este projeto permite **extrair texto de arquivos PDF**, **classificar o conteúd
 Antes de rodar o projeto, instale os seguintes pacotes Python:
 
 ```bash
+pip install PyMuPDF
 pip install fitz
 pip install scikit-learn
 pip install nltk
