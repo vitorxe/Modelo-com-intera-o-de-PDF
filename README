@@ -20,7 +20,6 @@ Antes de rodar o projeto, instale os seguintes pacotes Python:
 
 ```bash
 pip install PyMuPDF
-pip install fitz
 pip install scikit-learn
 pip install nltk
 pip install pandas
